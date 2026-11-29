@@ -3,6 +3,8 @@
 Deployed Pi-hole on my Proxmox homelab to provide network-level DNS filtering and block advertisements, trackers, and unwanted domains. This project allowed me to practice Linux administration, DNS configuration, virtualization, and network troubleshooting.
 
 
+<img width="1449" height="1299" alt="image" src="https://github.com/user-attachments/assets/cac53f75-a6fc-4230-92e6-f5caed722caf" />
+
 
 ![[Pasted image 20261123215249.png]]
 
