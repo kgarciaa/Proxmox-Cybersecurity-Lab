@@ -16,6 +16,8 @@ Proxmox setup
     
 - **PSU:** 600W Apevia
 
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/e36481a3-a037-4799-a1bc-1153723915b6" />
+
 ![Pasted image 20261120184112.png](app://4eb01deca2d0827ec1e6335dcef9b5ff45bd/D:/Cybersecurity/Cybersecurity/Proxmox%20Homelab/Pasted%20image%2020261120184112.png?1795218072446)
 
 With some spare parts from upgrading my gaming PC, I built a mini PC node and installed Proxmox on it.
