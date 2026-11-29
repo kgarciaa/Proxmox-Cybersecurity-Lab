@@ -100,4 +100,4 @@ lab environment is intended for cybersecurity practice:
 
 ### **7. Remote Access**
 
-I use **Tailscale** to access Proxmox remotely from your laptop without exposing Proxmox directly to the internet.
+I use **Tailscale** to access Proxmox remotely from my laptop without exposing Proxmox directly to the internet.
